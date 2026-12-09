@@ -20,3 +20,5 @@ Stop guessing on single-card links or risking unnecessary hard credit pulls. Cho
 - **مقایسه کامل زولف و کپیتال وان (فارسی):** https://titanguard132.github.io/zolve-no-ssn-guide/zolve-vs-capital-one-fa.html
 - **All Links Hub (Linktree):** https://linktr.ee/behroocredit
 - **In-Depth Articles (Substack):** https://behroocreditguide.substack.com/
+- **Venice AI Private & Uncensored Guide +  Credits (EN):** https://titanguard132.github.io/venice-ai-private-guide/
+- **راهنمای فارسی هوش مصنوعی خصوصی و بدون سانسور ونیس (۱۰ دلار اعتبار رایگان):** https://titanguard132.github.io/venice-ai-private-guide/fa.html
