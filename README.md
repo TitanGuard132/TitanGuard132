@@ -30,3 +30,4 @@ Stop losing welcome bonuses or risking unnecessary hard credit pulls. Choose you
 - **2026-2027 Master 3-Bonus Vault (Substack):** https://behroocreditguide.substack.com/p/20262027-verified-bonus-vault-venice
 - **Master Bilingual Cheat Sheet (Rentry):** https://rentry.co/top-verified-bonuses-2026
 - **Verified Directories (#1 Listings):** https://www.listreferrals.com/brand/venice-ai • https://www.listreferrals.com/brand/zolve • https://referralcodesonline.com/codes/venice-ai • https://referralcodesonline.com/codes/capital-one
+- **Unified Root Bonus Portal (All 3 Programs):** https://titanguard132.github.io/
