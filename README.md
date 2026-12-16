@@ -30,4 +30,10 @@ Stop losing welcome bonuses or risking unnecessary hard credit pulls. Choose you
 - **2026-2027 Master 3-Bonus Vault (Substack):** https://behroocreditguide.substack.com/p/20262027-verified-bonus-vault-venice
 - **Master Bilingual Cheat Sheet (Rentry):** https://rentry.co/top-verified-bonuses-2026
 - **Verified Directories (#1 Listings):** https://www.listreferrals.com/brand/venice-ai • https://www.listreferrals.com/brand/zolve • https://referralcodesonline.com/codes/venice-ai • https://referralcodesonline.com/codes/capital-one
+- **NEW — Runnable `@veniceai/mcp-server` Starter Repo (Claude Desktop, Cursor, Windsurf, Cline):** https://github.com/TitanGuard132/venice-mcp-quickstart
+- **NEW — Venice AI MCP Server 2-Minute Setup Guide:** https://titanguard132.github.io/venice-ai-private-guide/venice-mcp-server-setup.html
+- **NEW — Venice AI Promo Code vs Referral Link Rules (2026 — Why Coupon Sites Fail + Silent Redirect Tip):** https://titanguard132.github.io/venice-ai-private-guide/venice-ai-promo-referral-code-2026.html
+- **NEW — Capital One Referral Link Rules Checklist (2026 — 14 Eligible Cards & Discover Rule):** https://titanguard132.github.io/capitalone-preapproval-guide/capital-one-referral-link-rules-2026.html
+- **NEW — Zolve Credit Card Paused Status (Dec 2026) & Instant Capital One Backup Guide:** https://titanguard132.github.io/zolve-no-ssn-guide/zolve-credit-card-paused-alternatives.html
+- **Visual Infographic Guides (Gallery & Pinterest Board):** https://titanguard132.github.io/pin-gallery.html • https://www.pinterest.com/titanguard84/verified-ai-us-credit-bonuses/
 - **Unified Root Bonus Portal (All 3 Programs):** https://titanguard132.github.io/
