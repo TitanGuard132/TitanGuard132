@@ -30,6 +30,11 @@ Stop losing welcome bonuses or risking unnecessary hard credit pulls. Choose you
 - **2026-2027 Master 3-Bonus Vault (Substack):** https://behroocreditguide.substack.com/p/20262027-verified-bonus-vault-venice
 - **Master Bilingual Cheat Sheet (Rentry):** https://rentry.co/top-verified-bonuses-2026
 - **Verified Directories (#1 Listings):** https://www.listreferrals.com/brand/venice-ai • https://www.listreferrals.com/brand/zolve • https://referralcodesonline.com/codes/venice-ai • https://referralcodesonline.com/codes/capital-one
+- **NEW — Curated Open-Source Directory (`Awesome Zero-Data-Retention AI`):** https://github.com/TitanGuard132/awesome-zero-data-retention-ai
+- **NEW — Free Interactive AI ROI Calculator (Venice vs ChatGPT & Claude):** https://titanguard132.github.io/venice-ai-private-guide/venice-ai-roi-calculator.html
+- **NEW — 30-Second US Newcomer Credit Card Eligibility Wizard:** https://titanguard132.github.io/capitalone-preapproval-guide/us-credit-eligibility-wizard.html
+- **NEW — Indian Students Spring 2027 US Banking & Credit Roadmap:** https://titanguard132.github.io/zolve-no-ssn-guide/indian-students-spring-2027-us-credit-guide.html
+- **NEW — Global Multilingual Guides:** [Español](https://titanguard132.github.io/es.html) • [Deutsch (DSGVO)](https://titanguard132.github.io/de.html) • [Français (RGPD)](https://titanguard132.github.io/fr.html) • [中文](https://titanguard132.github.io/zh.html) • [فارسی](https://titanguard132.github.io/fa.html)
 - **NEW — Runnable `@veniceai/mcp-server` Starter Repo (Claude Desktop, Cursor, Windsurf, Cline):** https://github.com/TitanGuard132/venice-mcp-quickstart
 - **NEW — Venice AI MCP Server 2-Minute Setup Guide:** https://titanguard132.github.io/venice-ai-private-guide/venice-mcp-server-setup.html
 - **NEW — Venice AI Promo Code vs Referral Link Rules (2026 — Why Coupon Sites Fail + Silent Redirect Tip):** https://titanguard132.github.io/venice-ai-private-guide/venice-ai-promo-referral-code-2026.html
