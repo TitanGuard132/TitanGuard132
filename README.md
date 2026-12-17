@@ -1,5 +1,17 @@
 # Verified Active Referral Hubs: Venice AI ($10 Free Credits) + US Credit Guides (Dec 2026 • EN & FA)
 
+<!-- WINWIN_SCHEMATIC_V1 -->
+### Why Use These Verified Referral Links Instead of Signing Up Directly? (1-Glance Transparent Win-Win)
+
+| Path | What YOU Pay | What YOU Get | What Supports These Free Tools |
+| :--- | :--- | :--- | :--- |
+| **❌ Direct Signup (typing URL yourself)** | Standard price ($0 saved) | **$0** Venice credits • **$0** Zolve bonus • Same CapOne terms | **$0** support for these free open-source guides |
+| **✅ Via Verified Link (`Same Tab — $0 Extra`)** | **Exact same price ($0 extra)** | **+$10 Venice Pro/API Credits** • **+$50 Zolve Card Bonus** • **100% Official Capital One $200/75K Soft-Pull** | Transparent thank-you reward keeps all 11-language hubs, MCP kits & calculators 100% free! |
+
+```text
+[1. Click Verified Link] ──▶ [2. Stay in Same Browser Tab] ──▶ [3. Sign Up / Upgrade] ──▶ ✅ Mutual Win-Win ($0 Extra Cost)
+```
+
 Stop losing welcome bonuses or risking unnecessary hard credit pulls. Choose your exact goal below:
 
 | Your Goal / Situation | Best First Step | Why It Wins | Direct Link / Code |
@@ -11,6 +23,18 @@ Stop losing welcome bonuses or risking unnecessary hard credit pulls. Choose you
 > **Upfront Transparency Disclosure:** These independent guides contain disclosed personal referral links for **Venice AI** (`?ref=jLW2QD`), **Capital One**, and **Zolve** (`ZOLVE-8J86EQE`). On Venice AI (`Give $10, Get $10`), both you and the referrer receive **$10 in platform/API credits** when you upgrade to Pro (credits, not a checkout discount). On Capital One and Zolve, if you qualify as a new customer at **$0 extra cost to you**, the referrer may earn a referral bonus. All three services keep your personal info, chats, and credit score 100% private. *(Note: Venture X is not in the 14-card Capital One lineup; Zolve periodically pauses/reopens new credit card intake while checking stays open.)*
 
 ### Interactive Matchers & Deep Guides
+
+<!-- WINWIN_SCHEMATIC_V1 -->
+### Why Use These Verified Referral Links Instead of Signing Up Directly? (1-Glance Transparent Win-Win)
+
+| Path | What YOU Pay | What YOU Get | What Supports These Free Tools |
+| :--- | :--- | :--- | :--- |
+| **❌ Direct Signup (typing URL yourself)** | Standard price ($0 saved) | **$0** Venice credits • **$0** Zolve bonus • Same CapOne terms | **$0** support for these free open-source guides |
+| **✅ Via Verified Link (`Same Tab — $0 Extra`)** | **Exact same price ($0 extra)** | **+$10 Venice Pro/API Credits** • **+$50 Zolve Card Bonus** • **100% Official Capital One $200/75K Soft-Pull** | Transparent thank-you reward keeps all 11-language hubs, MCP kits & calculators 100% free! |
+
+```text
+[1. Click Verified Link] ──▶ [2. Stay in Same Browser Tab] ──▶ [3. Sign Up / Upgrade] ──▶ ✅ Mutual Win-Win ($0 Extra Cost)
+```
 - **Venice AI Private & Uncensored Guide + $10 Free Credits (EN):** https://titanguard132.github.io/venice-ai-private-guide/
 - **Venice AI vs. ChatGPT & Claude Privacy Matrix:** https://titanguard132.github.io/venice-ai-private-guide/venice-ai-vs-chatgpt-claude.html
 - **Venice AI Private OpenAI-Compatible API Guide (Python / Cursor / MCP):** https://titanguard132.github.io/venice-ai-private-guide/venice-ai-api-developers.html
